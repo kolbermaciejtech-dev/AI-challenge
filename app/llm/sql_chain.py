@@ -6,7 +6,6 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 from langchain.chains import create_sql_query_chain
 from langchain_core.output_parsers import StrOutputParser
-from langchain.chains.sql_database.prompt import PROMPT, SQL_RESPONSE_PROMPT
 from langchain_community.utilities import SQLDatabase
 from langchain_core.runnables import RunnablePassthrough
 from langsmith import trace
